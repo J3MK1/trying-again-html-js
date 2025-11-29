@@ -17,8 +17,8 @@ function showMessage(container, message){
 form.addEventListener('submit', function(e){
     e.preventDefault();
 
-    const messageSuccess = `Congrats! <b>${numberB.value}</b> (number B) is higher than <b>${numberA.value}</b> (number A)!`;
-    const messageFail = `Try again! <b>${numberA.value}</b> (number A) is higher than <b>${numberB.value}</b> (number B)!`;
+    const messageSuccess = `Congrats! <b>${numberB.value}</b> (number B) is greater than <b>${numberA.value}</b> (number A)!`;
+    const messageFail = `Try again! <b>${numberA.value}</b> (number A) is greater than <b>${numberB.value}</b> (number B)!`;
     const messageEqual = `Try Again! Numbers are equal!`
     if (numberB.value > numberA.value) {
         showMessage(containerMessageSuccess, messageSuccess);
